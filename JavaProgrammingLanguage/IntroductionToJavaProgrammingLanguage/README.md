@@ -21,10 +21,8 @@
 
 <p align="justify">Goal: Build a solid foundation in Java programming, strengthen logical thinking and problem-solving abilities, and prepare for developing scalable, maintainable, and efficient Backend Applications.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>[!Introduction To Programming With <strong><br />Java Programming Language]</strong>(https://www.youtube.com/watch?v=FbviMTJ_vP8&list=PL1DUmTEdeA6K7rdxKiWJq6JIxTvHalY8f)</th>
-    </tr>
-  </thead>
-</table>
+----------------------------------------------------------------------------------
+
+**Course:** Introduction to Programming with Java Programming Language
+
+**Playlist:** [Watch the complete course on YouTube](https://www.youtube.com/watch?v=FbviMTJ_vP8&list=PL1DUmTEdeA6K7rdxKiWJq6JIxTvHalY8f)
