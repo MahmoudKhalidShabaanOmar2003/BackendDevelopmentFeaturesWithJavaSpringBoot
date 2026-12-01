@@ -13,14 +13,14 @@
 
 ------------------------------------------------------------------------------------------------
 
-> [!Tip]
-> <p align="justify">**Any Java Computer Programming Codes , Or Systems Consist Of Inputs , Processing , Outputs...</p>
-
->   - <p align="justify">**Input (Data) Refers To Different Inputs , Or Data That Gets From The User Of Your Own Java Computer Programming Codes Like Rectangle Length , Or Rectangle Width...</p>
-
->   - <p align="justify">Processing (Method) Refers To Different Methods , Processes , Operations That Does On Different Inputs (Data) To Display The Output For The User Of Your Own Java Computer Programming Codes...</p>
-
->   - <p align="justify">Output Refers To The Result Of Processes (Operations , Or Methods) On Different Inputs Of Your Own Java Computer Programming Codes To Display Outputs For The User Of Your Own Java Computer Programming Codes...</p>
+> [!TIP]
+> **Any Java computer program or software system generally follows the Input – Processing – Output (IPO) Model.** This model describes how a program receives data, processes it, and produces meaningful results for the user.
+>
+> - **Input (Data):** Refers to the data or information received from the user or another data source. These inputs are used by the Java program to perform specific operations. For example, entering the length and width of a rectangle.
+>
+> - **Processing (Methods / Operations):** Refers to the operations, calculations, instructions, and methods performed on the input data to process it and generate the required results. For example, multiplying the rectangle's length by its width to calculate its area.
+>
+> - **Output (Results):** Refers to the final results produced after processing the input data. These results are presented to the user through the program. For example, displaying the calculated area of the rectangle.
 
 <table align="center">
   <tr>
