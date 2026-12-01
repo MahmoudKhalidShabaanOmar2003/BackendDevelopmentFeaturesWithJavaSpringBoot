@@ -15,8 +15,11 @@
 
 > [!Tip]
 > <p align="justify">**Any Java Computer Programming Codes , Or Systems Consist Of Inputs , Processing , Outputs...</p>
+
 >   - <p align="justify">**Input (Data) Refers To Different Inputs , Or Data That Gets From The User Of Your Own Java Computer Programming Codes Like Rectangle Length , Or Rectangle Width...</p>
+
 >   - <p align="justify">Processing (Method) Refers To Different Methods , Processes , Operations That Does On Different Inputs (Data) To Display The Output For The User Of Your Own Java Computer Programming Codes...</p>
+
 >   - <p align="justify">Output Refers To The Result Of Processes (Operations , Or Methods) On Different Inputs Of Your Own Java Computer Programming Codes To Display Outputs For The User Of Your Own Java Computer Programming Codes...</p>
 
 <table align="center">
