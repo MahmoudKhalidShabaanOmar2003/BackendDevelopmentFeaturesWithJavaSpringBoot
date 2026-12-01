@@ -14,8 +14,18 @@
 ------------------------------------------------------------------------------------------------
 
 > [!Tip]
-> <p align="justify">Any Java Computer Programming Codes , Or Systems Consist Of Inputs , Processing , Outputs...</p>
-> 
+> <p align="justify">**Any Java Computer Programming Codes , Or Systems Consist Of Inputs , Processing , Outputs...</p>
+>   - <p align="justify">**Input (Data) Refers To Different Inputs , Or Data That Gets From The User Of Your Own Java Computer Programming Codes Like Rectangle Length , Or Rectangle Width...</p>
+>   - <p align="justify">Processing (Method) Refers To Different Methods , Processes , Operations That Does On Different Inputs (Data) To Display The Output For The User Of Your Own Java Computer Programming Codes...</p>
+>   - <p align="justify">Output Refers To The Result Of Processes (Operations , Or Methods) On Different Inputs Of Your Own Java Computer Programming Codes To Display Outputs For The User Of Your Own Java Computer Programming Codes...</p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class0/IntroductionToProgrammingWithJAVA/0-What'sProgrammingImages/RectangleArea.png" width="500" />
+    </td>
+  </tr>
+</table>
 
 ------------------------------------------------------------------------------------------------
 
@@ -51,3 +61,5 @@
 
 -----------------------------------------------------------------------------------------------------
 
+> [!Important]
+> <p align="justify">**If The Problem Of Your Own Java Computer Programming Codes Is A Complex Problem , Then You Should Divide It Into More Than One Subproblems , And Finally Analyze Each Subproblem As above...</p>
