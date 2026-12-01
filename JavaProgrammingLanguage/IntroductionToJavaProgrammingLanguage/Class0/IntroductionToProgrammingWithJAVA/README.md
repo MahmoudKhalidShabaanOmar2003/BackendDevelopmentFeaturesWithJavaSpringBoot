@@ -16,11 +16,11 @@
 > [!TIP]
 > **Any Java computer program or software system generally follows the Input – Processing – Output (IPO) Model.** This model describes how a program receives data, processes it, and produces meaningful results for the user.
 >
-> - <p align="justify">**Input (Data):** Refers to the data or information received from the user or another data source. These inputs are used by the Java program to perform specific operations. For example, entering the length and width of a rectangle.</p>
+> - <p align="justify">Input (Data): Refers to the data or information received from the user or another data source. These inputs are used by the Java program to perform specific operations. For example, entering the length and width of a rectangle.</p>
 >
-> - **Processing (Methods / Operations):** Refers to the operations, calculations, instructions, and methods performed on the input data to process it and generate the required results. For example, multiplying the rectangle's length by its width to calculate its area.
+> - <p align="justify">Processing (Methods / Operations): Refers to the operations, calculations, instructions, and methods performed on the input data to process it and generate the required results. For example, multiplying the rectangle's length by its width to calculate its area.</p>
 >
-> - **Output (Results):** Refers to the final results produced after processing the input data. These results are presented to the user through the program. For example, displaying the calculated area of the rectangle.
+> - <p align="justify">Output (Results): Refers to the final results produced after processing the input data. These results are presented to the user through the program. For example, displaying the calculated area of the rectangle.</p>
 
 <table align="center">
   <tr>
