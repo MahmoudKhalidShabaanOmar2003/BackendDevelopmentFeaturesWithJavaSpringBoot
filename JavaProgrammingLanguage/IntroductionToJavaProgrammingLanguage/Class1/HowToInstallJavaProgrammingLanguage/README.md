@@ -67,7 +67,7 @@
 
 ----------------------------------------------------------------------------------------------------------
 
-<table>
+<table align="center">
   <tr>
     <td>
       <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/01-InstallTheJavaLanguage1.png" width="500" />
