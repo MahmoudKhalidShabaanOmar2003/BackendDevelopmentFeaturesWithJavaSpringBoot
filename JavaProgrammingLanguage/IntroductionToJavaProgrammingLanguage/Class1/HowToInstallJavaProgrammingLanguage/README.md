@@ -54,7 +54,7 @@
       <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JRE.png" width="300" />
     </td>
     <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JVM.png" width="100" />
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JVM.png" width="300" />
     </td>
   </tr>
 </table>
@@ -75,7 +75,7 @@
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/01-InstallTheJavaLanguage1.png" width="500" />
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/02-InstallTheJavaLanguage2.png" width="500" />
     </td>
   </tr>
 </table>
