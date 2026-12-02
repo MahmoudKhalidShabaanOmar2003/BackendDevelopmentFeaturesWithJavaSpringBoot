@@ -69,4 +69,8 @@
 
 --------------------------------------------------------------------------------------------------------
 
-[!(https://img.youtube.com/vi/FbviMTJ_vP8/maxresdefault.jpg)](https://www.youtube.com/watch?v=FbviMTJ_vP8&list=PL1DUmTEdeA6K7rdxKiWJq6JIxTvHalY8f)
+[!IntroductionToProgramming](https://www.youtube.com/watch?v=FbviMTJ_vP8&list=PL1DUmTEdeA6K7rdxKiWJq6JIxTvHalY8f)
+<br />
+[!IntroductionToProgrammingWithJavaProgrammingLanguage](https://www.youtube.com/watch?v=KYhy6Q914C0&list=PL1DUmTEdeA6K7rdxKiWJq6JIxTvHalY8f&index=2)
+
+----------------------------------------------------------------------------------------------------------
