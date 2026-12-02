@@ -54,7 +54,7 @@
       <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JRE.png" width="300" />
     </td>
     <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JVM.png" width="300" />
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class1/HowToInstallJavaProgrammingLanguage/1-HowToInstallJavaProgrammingLanguageImages/JVM.png" width="100" />
     </td>
   </tr>
 </table>
