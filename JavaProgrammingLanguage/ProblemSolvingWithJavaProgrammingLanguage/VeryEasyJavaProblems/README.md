@@ -1,3 +1,3 @@
-<h1 align="justify">Very Easy Problem Solving With Java Programming Language:</p>
+### Very Easy Problem Solving With Java Programming Language:
 
-[Edabit-VeryEasyJavaProblems](https://edabit.com/challenges/java)
+  [Edabit-VeryEasyJavaProblems](https://edabit.com/challenges/java)
