@@ -1,6 +1,6 @@
 # Problem Solving with Java
 
-<p align="justify"> This folder contains a comprehensive collection of Java programming challenges and practical problem-solving exercises from the \<strong>Edabit\</strong> platform. The problems are organized according to different difficulty levels (Easy, Medium, and Hard) to progressively improve Java programming skills, strengthen logical thinking, enhance analytical abilities, and develop efficient algorithmic solutions. \</p>
+<p align="justify"> This folder contains a comprehensive collection of Java programming challenges and practical problem-solving exercises from the <strong>Edabit</strong> platform. The problems are organized according to different difficulty levels (Easy, Medium, and Hard) to progressively improve Java programming skills, strengthen logical thinking, enhance analytical abilities, and develop efficient algorithmic solutions...</p>
 
 The main objectives of this section are:
 
