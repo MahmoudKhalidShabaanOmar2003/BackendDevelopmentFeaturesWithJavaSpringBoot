@@ -44,3 +44,10 @@
 
     - <p align="justify">02.2.3.2)**/**/: It Is Mainly Used To Make A Multiple Lines Comments In Your Own Java Computer Programming Codes...</p>
   
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/DifferentTypesOfComments.png" width="600" />
+    </td>
+  </tr>
+</table>
