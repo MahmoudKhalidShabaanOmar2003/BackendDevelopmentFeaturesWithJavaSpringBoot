@@ -38,8 +38,9 @@
 
   - <p align="justify">02.2.2)**Different Comments In Your Own Java Computer Programming Codes Does Not Appear For Different Users Of Your Own Java Computer Programming Codes...</p>
 
-  - <p align="justify">02.2.3)**<strong>There Are Different Types Of Comments In The Java Programming Language Like:</strong>
-  </p>
-     - <p align="justify">02.2.3.1)**: It Is Mainly Used To Make A Single Line Comment In Your Own Java Computer Programming Codes...</p>
+  - <p align="justify"><strong>02.2.3)**There Are Different Types Of Comments In The Java Programming Language Like:</strong></p>
+  
+    - <p align="justify">02.2.3.1)**//: It Is Mainly Used To Make A Single Line Comment In Your Own Java Computer Programming Codes...</p>
 
-    
+    - <p align="justify">02.2.3.2)**/**/: It Is Mainly Used To Make A Multiple Lines Comments In Your Own Java Computer Programming Codes...</p>
+  
