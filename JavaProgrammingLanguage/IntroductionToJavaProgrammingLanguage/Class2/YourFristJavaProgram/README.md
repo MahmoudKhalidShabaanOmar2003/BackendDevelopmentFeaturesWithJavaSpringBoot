@@ -40,7 +40,6 @@
 
   - <p align="justify">02.2.3)**<strong>There Are Different Types Of Comments In The Java Programming Language Like:</strong>
   </p>
-  
-   - <p align="justify">02.2.3.1)**: It Is Mainly Used To Make A Single Line Comment In Your Own Java Computer Programming Codes...</p>
+     - <p align="justify">02.2.3.1)**: It Is Mainly Used To Make A Single Line Comment In Your Own Java Computer Programming Codes...</p>
 
     
