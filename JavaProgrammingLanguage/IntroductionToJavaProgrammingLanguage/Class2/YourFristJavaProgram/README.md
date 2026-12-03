@@ -22,10 +22,24 @@
 
     - <p align="justify">02.1.6)**Java Programming Language Is Object Oriented Programming (OOP) Language...</p>
 
-    <table align="justify">
+    <table align="center">
       <tr>
         <td>
-          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/YourFristJavaProgram.png" width="400" /> 
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/YourFristJavaProgram.png" width="600" /> 
         </td>
       </tr>
     </table>
+
+----------------------------------------------------------------------------------------
+
+### 02.2)**What Is The Comment In The Java Programming Language?
+
+  - <p align="justify">02.2.1)**Comment In The Java Programming Language Refers To Different Tips For Different Users , And Other Developers That Used Your Own Java Computer Programming Codes...</p>
+
+  - <p align="justify">02.2.2)**Different Comments In Your Own Java Computer Programming Codes Does Not Appear For Different Users Of Your Own Java Computer Programming Codes...</p>
+
+  - <p align="justify">02.2.3)**<strong>There Are Different Types Of Comments In The Java Programming Language Like:</strong>
+  </p>
+    - <p align="justify">02.2.3.1)**//: It Is Mainly Used To Make A Single Line Comment In Your Own Java Computer Programming Codes...</p>
+
+    
