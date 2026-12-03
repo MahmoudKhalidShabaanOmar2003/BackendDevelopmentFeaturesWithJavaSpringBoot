@@ -7,14 +7,7 @@
     - <p align="justify">02.1.1)**What Is The Method Inside The Class In The Java Programming Language?</p>
 
       - <p align="justify">Method Inside The Class Refers To Different Operations That Done On Different Data Items (Data) To Display The Output For Different Users Of Your Own Java Computer Programming Codes...</p>
-      
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/MainMethod.png" width="300" />
-    </td>
-  </tr>
-</table>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/MainMethod.png" width="300" align="center" />
     - <p align="justify">02.1.2)**What Is The Data Item Inside The Class In The Java Programming Language?</p>
 
       - <p align="justify">Data Item Refers To Different Data (Inputs) That Gets From The User Of Your Own Java Computer Programming Codes...</p>
