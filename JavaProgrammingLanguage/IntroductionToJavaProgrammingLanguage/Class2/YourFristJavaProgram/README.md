@@ -13,7 +13,8 @@
       - <p align="justify">Data Item Refers To Different Data , Or Inputs That Gets From The User Of Your Own Java Computer Programming Codes...</p>
 
 > [!Important]
-> <p align="justify"><strong>Any Java Computer Programming Program Must Contain At Least Only One Class To Infinite Numbers Of Classes... Like public class ClassName{}</strong></p>
+> <p align="justify"><strong>**Any Java Computer Programming Codes Must Contain At Least Only One Class To Infinite Numbers Of Classes... Like public class ClassName{}</strong></p>
+> <p align="justify"><strong>**Any Java Computer Programming Codes Must Be Within Class...</strong></p>
 > <div align="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/MainClass.png" width="500" /></div>
 
 
