@@ -47,7 +47,27 @@
 
 > [!Warning]
 > <p align="justify"><strong>**Any Printing Code Lines Must End With Semicolon (;) To Know Different Text Editors (IDEs) Like NetaBeans , Eclipise , Or ETC That It Is The Ending Of The Line , And Prevent The Syntax Error Happens While Executing , Or Running Your Own Java Computer Programming Codes...</strong></p>
-> <table align="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="500" /></table>
+> <div align="center">
+  <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="500" /></div>
+
+----------------------------------------------------------------------------------------------------------
+
+> [!Important]
+> <p align="justify">**Different Text Editors (IDEs) , Or Compilers Like NetBeans , Eclipise , Or ETC When Running , Or Executing Your Own Java Computer Programming Agenors Different Spaces In The Source Codes Of Your Own Java Computer Programming Codes...</p>
+> <div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(1).png" width="500" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(2).png" width="500" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ----------------------------------------------------------------------------------------------------------
 
@@ -84,3 +104,8 @@
     </td>
   </tr>
 </table>
+
+----------------------------------------------------------------------------------------------------------
+
+#### 03.6)**Different Examples Of Different Escape Characters:
+
