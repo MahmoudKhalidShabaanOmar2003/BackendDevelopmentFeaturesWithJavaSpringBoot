@@ -92,8 +92,15 @@
           <td>
             <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="400" />
           </td>
-          <td>
-            <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError2.png" width="400" />
-          </td>
         </tr>
       </table>
+
+    - <p align="justify">Example 2)**If You Change Any Letter From Capital Letter To Small Letter Like If You Change The Frist Letter From The System Package From The Capital Letter To Small Letter Like system Package...</p>
+
+    <table align="center">
+      <tr>
+        <td>
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="400" />
+        </td>
+      </tr>
+    </table>
