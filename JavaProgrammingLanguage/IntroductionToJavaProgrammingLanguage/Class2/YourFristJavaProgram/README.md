@@ -58,17 +58,29 @@
   - <p align="justify"><strong>02.3.3)**Compile The Source Codes Of Your Own Java Computer Programming Codes...</strong></p>
 
 > [!Tip]
-> <p align="justify">Tip 1)**The Result Of The Compilation Process Of Your Own Java Computer Programming Codes Return The Bytecode Of Your Own Java Computer Programming Codes...</p>
-> <p align="justify">Tip 2)**The ByteCode File Of Your Own Java Computer Programming Codes Is Generated From The Compiler For The JVM (Java Virtual Machine) To Read , Or Interpret , Not For Different Users To Understand...</p>
+> <p align="justify"><strong>Tip 1)**The Result Of The Compilation Process Of Your Own Java Computer Programming Codes Return The Bytecode Of Your Own Java Computer Programming Codes...</strong></p>
+> <p align="justify"><strong>Tip 2)**The ByteCode File Of Your Own Java Computer Programming Codes Is Generated From The Compiler For The JVM (Java Virtual Machine) To Read , Or Interpret , Not For Different Users To Understand...</strong></p>
 > <div align="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/ByteCodeOfYourOwnJavaComputerProgrammingCodes%20(1).png" width="300" /></div>
-> <p align="justify">Tip 3)**The Bytecode File Of Your Own Java Computer Programming Codes Is Saved In File.CLASS...</p>
+> <p align="justify"><strong>Tip 3)**The Bytecode File Of Your Own Java Computer Programming Codes Is Saved In File.CLASS...</strong></p>
 
 > [!Warning]
-> <p align="justify">**If The Result Of The Compilation Process Of Your Own Java Computer Programming Codes Is Incorrect , Then You Must Return To Check The Source Codes Of Your Own Java Computer Programming Codes...</p>
+> <p align="justify"><strong>**If The Result Of The Compilation Process Of Your Own Java Computer Programming Codes Is Incorrect , Then You Must Return To Check The Source Codes Of Your Own Java Computer Programming Codes...</strong></p>
 
   - <p align="justify"><strong>02.3.4)**Run , Or Execute The Bytecode Of Your Own Java Computer Programming Codes...</strong>
   </p>
 
   - <p align="justify"><strong>02.3.5)**Displaying The Result (Output) Of Your Own Java Computer Programming Codes For Different Users...</strong></p>
 
+> [!Important]
+> <p align="justify"><strong>**Java Programming Language Is A Case Sensitive Programming Language , This Means Different Classes , Methods ,  And More Affected By Capital Letters , Or Small Letters In Your Own Java Computer Programming Codes...</strong></p>
+
+> [!Warning]
+> <p align="justify"><strong>**Any Java Coding Line In Your Own Java Computer Programming Codes Must End With Semicolon (;) , Because Semicolon (;) Knows Different Text Editors (IDEs) Like NetaBeans About The Ending Of Any Java Coding Line In Your Own Java Computer Programming Codes...</strong></p>
+
 -----------------------------------------------------------------------------------------------------------
+
+### 02.3.5)**What Is Different Types Of Errors In The Java Programming Language?
+
+  - <p align="justify"><strong>02.3.5.1)**What Is The Syntax Error?</strong></p>
+    - <p align="justify">**Syntax Error In The Java Programming Detected By The Compiler Or Text Editor (IDE) Like NetaBeans...</p>
+    
