@@ -45,6 +45,12 @@
 
 ----------------------------------------------------------------------------------------------------------
 
+> [!Warning]
+> <p align="justify"><strong>**Any Printing Code Lines Must End With Semicolon (;) To Know Different Text Editors (IDEs) Like NetaBeans , Eclipise , Or ETC That It Is The Ending Of The Line , And Prevent The Syntax Error Happens While Executing , Or Running Your Own Java Computer Programming Codes...</strong></p>
+> <table align="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="500" /></table>
+
+----------------------------------------------------------------------------------------------------------
+
 ### 03.5)**What Is The Escape Characters In The Java Programming Language?
 
   - <p align="justify"><strong>03.5.1)**Escape Character</strong>: Is A Way Of Formatting Or Styling Different Java Programming Codes Of Your Own Java Computer Programming Codes...</p>
@@ -63,3 +69,18 @@
   - <p align="justify"><strong>03.5.1.1.5)**&quot;\B&quot;:</strong> Back Space , It Positions The Screen Cursor To The Next Back Space Stop , And Finally It Is Mainly Used To Make An One Step Back Only In Your Own Java Computer Programming Codes... , It Is Mainly Used To Remove Only One Letters Before &quot;\B&quot;...</p>
 
   - <p align="justify"><strong>03.5.1.1.6)**&quot;\R&quot;:</strong> Carriage Return , It Positions The Screen Cursor To The Begging Of The Same Line Not Advance To The Next Line , Any Characters Output After The Carriage Return Overwrite Any Characters Previously Before The Carriage Return , And Finally It Is Mainly Used To Used To Move The Screen Cursor To The Beginning Of The Same Line...</p>
+
+----------------------------------------------------------------------------------------------------
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingDifferentEscapeCharacters2.png" width="600" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingDifferentEscapeCharacters1.png" width="600" />
+    </td>
+  </tr>
+</table>
