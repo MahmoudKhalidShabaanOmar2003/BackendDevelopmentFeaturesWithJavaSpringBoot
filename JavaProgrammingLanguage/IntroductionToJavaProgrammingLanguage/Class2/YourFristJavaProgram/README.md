@@ -77,11 +77,21 @@
 > [!Warning]
 > <p align="justify"><strong>**Any Java Coding Line In Your Own Java Computer Programming Codes Must End With Semicolon (;) , Because Semicolon (;) Knows Different Text Editors (IDEs) Like NetaBeans About The Ending Of Any Java Coding Line In Your Own Java Computer Programming Codes...</strong></p>
 
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Java%20Compilation%20and%20Execution%20Flowchart.png"  width="400" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Key%20Facts%20About%20Java%20Programming.png" width="400" />
+    </td>
+  </tr>
+</table>
 -----------------------------------------------------------------------------------------------------------
 
-### 02.3.5)**What Is Different Types Of Errors In The Java Programming Language?
+### 02.4)**What Is Different Types Of Errors In The Java Programming Language?
 
-  - <p align="justify"><strong>02.3.5.1)**What Is The Syntax Error?</strong></p>
+  - <p align="justify"><strong>02.4.1)**What Is The Syntax Error?</strong></p>
   
     - <p align="justify">**Syntax Error In The Java Programming Detected By The Compiler Or Text Editor (IDE) Like NetaBeans... For Example:</p>
 
@@ -104,3 +114,26 @@
         </td>
       </tr>
     </table>
+
+    - <p align="justify"><strong>02.4.2)**What Is Runtime Error?</strong></p>
+      
+      - <p align="justify"><strong>**It Causes Your Own Java Computer Programming Codes To Abort... For Example:</strong></p>
+
+        - <p align="justify">Example 1: If You Divide Any Numbers By Zero , Because It Produces Infinite Value...</p>
+
+        <table align="center">
+          <tr>
+            <td>
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/RunTimeError1.png" width="400" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/RunTimeError2.png" width="400" />
+            </td>
+          </tr>
+        </table>
+
+    - <p align="justify"><strong>02.4.3)**What Is The Logical Error?</strong></p>
+
+      - <p align="justify"><strong>**It Produces Incorrect Result Of Your Own Java Computer Programming Codes...</strong></p>
