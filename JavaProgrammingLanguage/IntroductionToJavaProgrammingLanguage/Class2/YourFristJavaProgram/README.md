@@ -157,12 +157,12 @@
 <table align="center">
   <tr>
     <td>
-          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgramOutput.png" width="500" />
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgram.png" width="500" />
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgram.png" width="500" />
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgramOutput.png" width="500" />
     </td>
   </tr>
 </table>
