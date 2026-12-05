@@ -51,9 +51,7 @@
   
 > [!Important]
 > <p align="justify"><strong>**The Source Codes Of Your Own Java Computer Programming Codes Is Developed By The Programmer...</strong></p>
-
-> <div align="center"><img  
-src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SourceCodeOfYourOwnJavaComputerProgrammingCodes%20.png" width="300" /></div>
+> <div align="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SourceCodeOfYourOwnJavaComputerProgrammingCodes%20.png" width="300" /></div>
 
   - <p align="justify"><strong>02.3.2)**Store The Source Codes Of Your Own Java Computer Programming Codes On The Disk...</strong></p>
   
