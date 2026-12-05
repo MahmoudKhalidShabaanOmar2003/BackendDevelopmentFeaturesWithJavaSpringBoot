@@ -147,7 +147,7 @@
                     <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/LogicalError1.png" width="400" />
           </td>
           <td>
-                    <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/LogicalError2.png" width="400" />
+                    <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/LogicalErrorOutput.png" width="400" />
           </td>
         </tr>
       </table>
