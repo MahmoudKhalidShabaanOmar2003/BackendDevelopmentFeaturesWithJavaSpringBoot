@@ -30,3 +30,13 @@
 
 ----------------------------------------------------------------------------------------------------------
 
+### 03.5)**What Is The Escape Characters In The Java Programming Language?
+
+- <p align="justify"><strong>03.5.1)**Escape Character</strong>: Is A Way Of Formatting Or Styling Different Java Programming Codes Of Your Own Java Computer Programming Codes...</p>
+
+- <p align="justify"><strong>03.5.1.1)**There Are Different Types Of Escape Characters , Or Escape Sequences Like:</strong>
+</p>
+
+  - <p align="justify">&quot;\&quot;&quot;: It Is Mainly Used To Print A Double Quotation In Your Own Java Computer Programming Codes...</p>
+
+  
