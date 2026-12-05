@@ -113,8 +113,8 @@
 
 <table align="center">
   <tr>
-    <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DifferentEscapeCharactersExamples%20(3).png" width="800" />
+    <td colspan="2">
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DifferentEscapeCharactersExamples%20(3).png" width="870" />
     </td>
   </tr>
   <tr>
