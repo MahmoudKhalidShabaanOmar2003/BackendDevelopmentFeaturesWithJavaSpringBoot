@@ -111,3 +111,18 @@
 
 #### 03.6)**Different Examples Of Different Escape Characters:
 
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DifferentEscapeCharactersExamples%20(3).png" width="800" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DifferentEscapeCharactersExamples%20(2).png" width="435" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class3/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DifferentEscapeCharactersExamples%20(2).png" width="435" />
+    </td>
+  </tr>
+</table>
