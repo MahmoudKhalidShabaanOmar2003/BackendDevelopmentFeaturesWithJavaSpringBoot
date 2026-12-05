@@ -80,13 +80,16 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Java%20Compilation%20and%20Execution%20Flowchart.png"  width="400" />
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Java%20Compilation%20and%20Execution%20Flowchart.png"  width="600" />
     </td>
-    <td>
-      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Key%20Facts%20About%20Java%20Programming.png" width="400" />
+  </tr>
+  <tr>
+        <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/Key%20Facts%20About%20Java%20Programming.png" width="600" />
     </td>
   </tr>
 </table>
+
 -----------------------------------------------------------------------------------------------------------
 
 ### 02.4)**What Is Different Types Of Errors In The Java Programming Language?
@@ -137,3 +140,29 @@
     - <p align="justify"><strong>02.4.3)**What Is The Logical Error?</strong></p>
 
       - <p align="justify"><strong>**It Produces Incorrect Result Of Your Own Java Computer Programming Codes...</strong></p>
+
+      <table align="center">
+        <tr>
+          <td>
+                    <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/LogicalError1.png" width="400" />
+          </td>
+          <td>
+                    <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/LogicalError2.png" width="400" />
+          </td>
+        </tr>
+      </table>
+
+------------------------------------------------------------------------------------------------------------
+
+<table align="center">
+  <tr>
+    <td>
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgramOutput.png" width="500" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/FristJavaProgram.png" width="500" />
+    </td>
+  </tr>
+</table>
