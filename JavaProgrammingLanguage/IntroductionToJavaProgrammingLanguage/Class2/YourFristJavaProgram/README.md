@@ -82,5 +82,18 @@
 ### 02.3.5)**What Is Different Types Of Errors In The Java Programming Language?
 
   - <p align="justify"><strong>02.3.5.1)**What Is The Syntax Error?</strong></p>
-    - <p align="justify">**Syntax Error In The Java Programming Detected By The Compiler Or Text Editor (IDE) Like NetaBeans...</p>
-    
+  
+    - <p align="justify">**Syntax Error In The Java Programming Detected By The Compiler Or Text Editor (IDE) Like NetaBeans... For Example:</p>
+
+      - Example 1)**If You Forget To Put Semicolon (;) Character At The End Of Any Java Coding Line In Your Own Java Computer Programming Codes...
+
+      <table align="center">
+        <tr>
+          <td>
+            <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError1.png" width="400" />
+          </td>
+          <td>
+            <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/SyntaxError2.png" width="400" />
+          </td>
+        </tr>
+      </table>
