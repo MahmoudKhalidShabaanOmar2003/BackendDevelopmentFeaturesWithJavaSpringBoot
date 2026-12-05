@@ -32,9 +32,13 @@
   - <p align="justify"><strong>02.2.1)**The Comment In The Java Programming Language Refers To Different Notes , Or Tips For Different Java Coding Lines To Know Different Users , Or Developers The Main Purpose Of Using This Java Line...</strong></p>
   - <p align="justify">02.2.2)**Different Comments In Your Own Java Computer Programming Codes Does Not Appear For Different Users , Or Developers Of Your Own Java Computer Programming Codes While Executing , Or Running Your Own Java Computer Programming Codes...</p>
   - <p align="justify">02.2.3)**There Are Different Types Of Comments In The Java Programming Language:</p>
+  
     - <p align="justify">02.2.3.1)**Single Line Comment: By Using Double Forwardslash (//)...</p>
+    
       - <p align="justify">// This Is A Single Line Comment In Your Own Java Computer Programming Codes... By Using Control (CTRL) + "حرف ال "ظ</p>
+      
     - <p align="justify">02.2.3.2)**Multiple Lines Comments: By Using (/**/)...</p>
+    
       - <p align="justify">/**/: This Is A Multiple Lines Of Comments In Your Own Java Computer Programming Codes...</p>
 
 <div class="center"><img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class2/YourFristJavaProgram/2-YourFristJavaProgramImages/DifferentTypesOfComments.png" width="500" /></div>
