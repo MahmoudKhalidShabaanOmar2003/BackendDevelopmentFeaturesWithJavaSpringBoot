@@ -54,3 +54,21 @@
     </tr>
   </tfoot>
 </table>
+
+------------------------------------------------------------------------------------------------
+
+### 05.2)**What Is The Precdence Of The Arithmetic Operations?
+
+  - <p align="justify"><strong>**Precdence Of Different Arithmetic Operations: </strong>It Refers To The Order , Or Priority Of Executing , Running Different Arithmetic Operation In The Java Programming Language...</p>
+
+  - <p align="justify"><strong>There Are Different Levels Of The Precdence Of Different Arithmetic Operations In The Java Programming Language Like:</strong></p>
+
+    - <p align="justify"><strong>**Parentheses ():</strong> It Has The Highest Order , Or Priority Evaluation , It Is Evaluated Frist , And Finally If Parentheses Are Nested , Then The Expression Inside Inner Most Pair Evaluated Frist...</p>
+
+    - <p align="justify"><strong>**Multiplication (*) , Division (/) , And Finally Modulus (Remainder (%)): </strong> Is Evaluated Second , If They Are Several Evaluated From Left To Right Expression...</p>
+
+    - <p align="justify"><strong>**Addition (+) , And Subtraction (-): </strong>Is Evaluated Last , If They Are Several Evaluated From Left To Right Expression...</p>
+
+    <div align="center">
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class5/ArithmeticOperations/5-DifferentArithmeticOperationsImages/PrecedenceOfDifferentArithmeticOperations.png" width="500" /> 
+    </div>
