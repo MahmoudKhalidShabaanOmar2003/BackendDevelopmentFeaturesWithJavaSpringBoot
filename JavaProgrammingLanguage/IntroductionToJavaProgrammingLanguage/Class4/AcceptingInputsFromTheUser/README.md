@@ -108,4 +108,13 @@
       Point Numbers...</td>
       <td>**8 Bytes...</td>
     </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">
+          <div align="center">
+            <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/DifferentJavaDataTypes.png" width="500" />
+          </div>
+        </td>
+      </tr>
+    </tfoot>
   </table>
