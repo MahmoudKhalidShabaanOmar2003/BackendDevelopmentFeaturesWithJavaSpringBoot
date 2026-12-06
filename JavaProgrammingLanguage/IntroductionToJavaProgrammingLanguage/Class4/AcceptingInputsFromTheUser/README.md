@@ -161,3 +161,62 @@
 </div>
 
 --------------------------------------------------------------------------------------------------------------
+
+### 04.5)**What Is The Concatenation In The Java Programming Language?
+
+  - <p align="justify">04.5.1)**Concatenation In The Java Programming Language Refers To Different Ways Of Concatting Different String Text With Different Types...</p>
+  
+  - <p align="justify">04.5.2)**There Are Different Types Of Concatting Different String Text With Different Data Types Like:</p>
+
+    - <p align="justify">04.5.2.1)**By Using: + To Concate Between Different String Text With Different Variables With Different Data Types...</p>
+
+    - <p align="justify">04.5.2.2)**By Using: , To Concate Between Different String Text With Different Variables With Different Data Types , By Using Any Java Formatting Specifiers Like:</p>
+
+      - <p align="justify">**In This Case , You Must Use <strong>System.out.printf("It Is Formatted Text");</strong> Is Mainly Used To Print A Formatted Text...</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Specifier</th>
+          <th>Data Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>%d</td>
+          <td>Integer (int)...</td>
+        </tr>
+        <tr>
+          <td>%f</td>
+          <td>Float...</td>
+        </tr>
+        <tr>
+          <td>%s</td>
+          <td>String...</td>
+        </tr>
+        <tr>
+          <td>%b</td>
+          <td>Boolean (bool)...</td>
+        </tr>
+        <tr>
+          <td>%c</td>
+          <td>Character (char)...</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">
+            <div align="center">
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(2).png" width="300" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <div align="center">
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(1).png" width="300" />
+            </div>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
