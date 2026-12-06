@@ -174,7 +174,7 @@
 
       - <p align="justify">**In This Case , You Must Use <strong>System.out.printf("It Is Formatted Text");</strong> Is Mainly Used To Print A Formatted Text...</p>
 
-    <table>
+    <table align="center">
       <thead>
         <tr>
           <th>Specifier</th>
@@ -207,14 +207,14 @@
         <tr>
           <td colspan="2">
             <div align="center">
-              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(2).png" width="300" />
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(2).png" width="500" />
             </div>
           </td>
         </tr>
         <tr>
           <td colspan="2">
             <div align="center">
-              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(1).png" width="300" />
+              <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/PrintF%20(1).png" width="500" />
             </div>
           </td>
         </tr>
