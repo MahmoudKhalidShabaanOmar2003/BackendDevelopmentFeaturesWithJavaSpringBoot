@@ -116,6 +116,16 @@
           </div>
         </td>
       </tr>
+      <tr>
+        <td>
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/DifferentDataTypes%20(2).png" width="500" />
+        </td>
+      </tr>
+      <tr>
+        <td colspan="4">
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/DifferentDataTypes%20(1).png" width="500" />
+        </td>
+      </tr>
     </tfoot>
   </table>
 
