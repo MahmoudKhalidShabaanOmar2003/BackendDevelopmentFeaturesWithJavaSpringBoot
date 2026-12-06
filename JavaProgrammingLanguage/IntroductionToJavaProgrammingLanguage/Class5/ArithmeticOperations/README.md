@@ -2,7 +2,7 @@
 
 ### 05.1)**There Are Different Arithmetic Operations In The Java Programming Language Same Like As Mathematics:
 
-<table>
+<table align="center">
   <thead>
     <tr>
       <th>Name:</th>
@@ -48,7 +48,7 @@
     <tr>
       <td colspan="4">
         <div align="center">
-          <img src="" width="500" />
+          <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class5/ArithmeticOperations/5-DifferentArithmeticOperationsImages/DifferentArithmeticOperations....png" width="500" />
         </div>
       </td>
     </tr>
