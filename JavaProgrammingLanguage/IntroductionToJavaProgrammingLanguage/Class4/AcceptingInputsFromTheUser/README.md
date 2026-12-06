@@ -118,3 +118,29 @@
       </tr>
     </tfoot>
   </table>
+
+-----------------------------------------------------------------------------------
+
+### 04.4)**What Is The Variable In The Java Programming Language?
+
+  - <p align="justify"><strong>**Variable In The Java Programming Language </strong>Is A Location In The Computer's Memory Where The Value Can Be Stored For Use By Your Own Java Computer Programming Codes...</p>
+
+    - <p align="justify"><strong>**What Is The Variable Declaration In The Java Programming Language?</strong></p>
+
+      - <p align="justify"><strong>**Variable Declaration: </strong>It Is The Way Of Declare The Variable With Name , And Data Type Before Intializing The Variable With Any Values...</p>
+      
+      - <p align="justify">**You Must Declare The Variable In Your Own Java Computer Programming Codes Before Intializing The Same Variable In Your Own Java Computer Programming Codes...</p>
+
+      - <p align="justify"><strong>**Declaration: DataType Identifier (VariableName)...</strong></p>
+
+      - <p align="justify">**You Can Declare The Variable Without Giving The Variable An Initial Value In The Same Step...</p>
+
+    - <p align="justify"><strong>**What Is The Variable Intilization In The Java Programming Language?</strong></p>
+
+      - <p align="justify"><strong>Variable Initialization:</strong> Is Identify The Variable By Using Initial Value...</p>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/DeclareAndIntializeVariable.png" width="700" />
+</div>
+
+--------------------------------------------------------------------------------------------------------------
