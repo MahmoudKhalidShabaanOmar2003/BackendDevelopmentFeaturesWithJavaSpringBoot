@@ -149,6 +149,13 @@
 
       - <p align="justify"><strong>Variable Initialization:</strong> Is Identify The Variable By Using Initial Value...</p>
 
+    - <P align="justify"><strong>**What Is Different Rules Of The Naming Convention Of Different Variable Names In The Java Programming Language?</strong></P>
+
+      - <p align="justify">Rule 1)**You Must Not Start The Variable Name By Using Numeric Characters Like 2 , 3 , Or ETC...</p>
+
+      - <p align="justify">Rule 2)**You Must Not Use Any Reserved Words In The Java Programming Language Like public , class , Scanner , System , Print , And More As A Variable Name...</p>
+
+      - <p align="justify">Rule 3)**You Can Use Any Numeric Characters In Between , Or At The End Of The Variable Name...</p>
 <div align="center">
   <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class4/AcceptingInputsFromTheUser/4-AcceptingDifferentInputsWithDifferentDataTypes/DeclareAndIntializeVariable.png" width="700" />
 </div>
