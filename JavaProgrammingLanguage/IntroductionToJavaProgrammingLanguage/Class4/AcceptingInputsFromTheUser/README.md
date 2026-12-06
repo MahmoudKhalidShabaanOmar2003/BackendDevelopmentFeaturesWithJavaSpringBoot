@@ -43,3 +43,69 @@
 
 --------------------------------------------------------------------------------------------------------
 
+### 04.3)**What Is Different Data Types In The Java Programming Language?
+
+  - <strong>**There Are Different Data Types In The Java Programming Language Like:</strong>
+
+  <table align="center">
+    <thead>
+      <tr>
+        <th>Num:</th>
+        <th>Abbreviation:</th>
+        <th>Description:</th>
+        <th>Size:</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>**int...</td>
+        <td>**Integer Numbers Only...</td>
+        <td>4 Bytes...</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>**char...</td>
+        <td>**Character , And <br />Small Integer Number...</td>
+        <td>2 Bytes...</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>**float...</td>
+        <td>**Floating Point Numbers...</td>
+        <td>**4 Bytes...</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>**short int (short)...</td>
+        <td>**Short Integer...</td>
+        <td>2 Bytes...</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>**long int (long)...</td>
+        <td>**Long Integer...</td>
+        <td>**4 Bytes...</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>**bool</td>
+        <td>**boolean Value It Can Be<br />
+        One Value Between Two Values Only<br />
+        True , Of False...</td>
+        <td>**1 Byte...</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>**double</td>
+        <td>**Double Precision Floating<br />
+        Point Numbers...</td>
+        <td>**8 Bytes...</td>
+      </tr>
+      <td>8</td>
+      <td>**long double...</td>
+      <td>**Long Double Precision Floating<br />
+      Point Numbers...</td>
+      <td>**8 Bytes...</td>
+    </tbody>
+  </table>
