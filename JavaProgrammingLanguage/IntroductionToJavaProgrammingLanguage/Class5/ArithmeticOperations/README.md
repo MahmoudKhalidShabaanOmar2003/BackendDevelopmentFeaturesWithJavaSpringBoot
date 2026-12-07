@@ -75,7 +75,7 @@
 
 -----------------------------------------------------------------------------------------------
 
-### Different Examples About Precedence Of Arithmetic Operations:
+### 5.3)**Different Examples About Precedence Of Arithmetic Operations:
 
 #### Example 1)**2 + 3 * 5 
 
@@ -132,3 +132,24 @@
 
 ------------------------------------------------------------------------
 
+### 5.4)**Data Type Of An Arithmetic Operations:
+
+  - <strong align="justify">05.4.1)**Data Type Of Any Arithmetic Expressions Dependence Of The Data Type Of It's Operands In Your Own Java Computer Programming Codes...</strong>
+
+  - <strong align="justify">05.4.2)**If Operators Are + (Addition) , - (Subtraction) , * (Multiplication) , / (Division) , And % (Modulus (Remainder)) , Then The Type Of An Arithmetic Expression Is:</strong>
+
+    - <p align="justify">05.4.2.1)**Then The Result Of An Arithmetic Expression Will Be Integer Data Type If All Operands Inside The Arithmetic Operation Are Integer Data Type...</p>
+
+    <div align="center">
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class5/ArithmeticOperations/5-DifferentArithmeticOperationsImages/DataTypeOfIt'sOperands%20(3).png" width="300" />
+    </div>
+
+    - <p align="justify">05.4.2.2)**Then The Result Of An Arithmetic Expression Will Be Float Data Type If At Least Only One Operand With A Float Data Type , And There Is No Any Operands With A Double Data Type In The Same Arithmetic Operation...</p>
+
+    <div align="center">
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class5/ArithmeticOperations/5-DifferentArithmeticOperationsImages/DataTypeOfIt'sOperands%20(2).png" width="300" />
+    </div>
+
+    - <p align="justify">05.4.2.3)**Then The Result Of An Arithmetic Expression Will Be A Double Data Type If Only One Operand Is Double Data Type Without Checking Other Data Types Of Different Operands In The Same Arithmetic Expression...</p>
+
+    
