@@ -152,4 +152,7 @@
 
     - <p align="justify">05.4.2.3)**Then The Result Of An Arithmetic Expression Will Be A Double Data Type If Only One Operand Is Double Data Type Without Checking Other Data Types Of Different Operands In The Same Arithmetic Expression...</p>
 
-    
+    <div align="center">
+      <img src="https://github.com/MahmoudKhalidShabaanOmar2003/BackendDevelopmentFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class5/ArithmeticOperations/5-DifferentArithmeticOperationsImages/DataTypeOfIt'sOperands%20(1).png" width="300" />
+    </div>
+------------------------------------------------------------------------------------------------    
