@@ -2,9 +2,9 @@
 
 <p align="justify"><strong>03.1)**There Are Different Ways Of Printing A Message For Different Users Of Your Own Java Computer Programming Codes Like:</strong></p>
 
-- <p align="justify"><strong>03.3.1)**System.out.print("Message Text");: </strong> It Is Mainly Used To Print A Message Text For Different Users Of Your Own Java Computer Programming Codes... In The Same Line...</p>
+- <p align="justify"><strong>03.3.1)**System.out.print("Message Text");: </strong> It Is Mainly Used To Print A Message Text For Different Users Of Your Own Java Computer Programming Codes... In The Same Line... , It Does Not Move The Screen Cursor To The Beginning Of The Next Line , But It Moves The Screen Cursor To The Ending Of The Same Line...</p>
 
-- <p align="justify"><strong>03.1.2)**System.out.println("Message Text");: </strong> It Is Mainly Used To Print A Message Text For Different Users Of Your Own Java Computer Programming Codes... In A New Line...</p>
+- <p align="justify"><strong>03.1.2)**System.out.println("Message Text");: </strong> It Is Mainly Used To Print A Message Text For Different Users Of Your Own Java Computer Programming Codes... In A New Line... , It Does Not Move The Screen Cursor To The Ending Of The Same Line , But It Moves The Screen Cursor To The Beginning Of The Next Line...</p>
 
 --------------------------------------------------------------------------------------------------
 
